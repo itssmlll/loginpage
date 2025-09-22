@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login Page</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    .glass {
+      background: rgba(255, 255, 255, 0.2);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+    }
+  </style>
+</head>
+<body class="bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 min-h-screen flex items-center justify-center px-4">
+
+  <div class="glass shadow-2xl rounded-2xl flex flex-col md:flex-row w-full max-w-4xl overflow-hidden">
+    
+    <!-- Left Image (Hanya tampil di desktop/tablet) -->
+    <div class="hidden md:block md:w-1/2">
+      <img src="https://i.ibb.co/NnJJ4qpk/Chat-GPT-Image-Jul-23-2025-09-19-41-AM.png" alt="Login Image" class="h-full w-full object-cover" />
+    </div>
+
+    <!-- Login Form -->
+    <div class="w-full md:w-1/2 p-8 md:p-12 bg-white bg-opacity-80">
+      
+      <!-- Icon Avatar -->
+      <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login Page</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      background: linear-gradient(to right, #e0e7ff, #f0f4ff);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .form-box {
+      max-width: 400px;
+      margin: 60px auto;
+      background-color: #fff;
+      padding: 30px 24px;
+      border-radius: 16px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    .form-title {
+      color: #4338ca;
+    }
+
+    .icon-container {
+      background-color: #e0e7ff;
+      padding: 16px;
+      border-radius: 9999px;
+    }
+
+    .form-input {
+      transition: all 0.3s ease;
+    }
+
+    .form-input:focus {
+      box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.4);
+    }
+
+    .submit-button:hover {
+      background-color: #4338ca;
+    }
+
+    @media (max-width: 480px) {
+      .form-box {
+        margin: 30px 16px;
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="form-box">
+    <!-- Ikon -->
+    <div class="flex justify-center mb-6">
+      <div class="icon-container">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 text-indigo-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5.121 17.804A4 4 0 018 16h8a4 4 0 012.879 1.804M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+        </svg>
+      </div>
+    </div>
+
+    <!-- Judul -->
+    <h2 class="form-title text-2xl md:text-3xl font-bold text-center mb-2">Welcome Back</h2>
+    <p class="text-center text-gray-600 mb-6">Login to your account</p>
+
+    <!-- Form -->
+    <form action="#" method="POST" class="space-y-5">
+
+      <!-- Email -->
+      <div>
+        <label for="email" class="block mb-1 text-sm font-semibold text-gray-700">Email</label>
+        <div class="relative">
+          <span class="absolute inset-y-0 left-0 flex items-center pl-3">
+            <svg class="h-5 w-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path d="M16 12H8m0 0l4-4m-4 4l4 4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <input type="email" id="email" name="email" class="form-input w-full pl-10 pr-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-400 focus:outline-none" placeholder="you@example.com" required />
+        </div>
+      </div>
+
+      <!-- Password -->
+      <div>
+        <label for="password" class="block mb-1 text-sm font-semibold text-gray-700">Password</label>
+        <div class="relative">
+          <span class="absolute inset-y-0 left-0 flex items-center pl-3">
+            <svg class="h-5 w-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path d="M12 15v2m0 0h.01M12 3a9 9 0 00-9 9v4a9 9 0 0018 0v-4a9 9 0 00-9-9z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <input type="password" id="password" name="password" class="form-input w-full pl-10 pr-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-400 focus:outline-none" placeholder="••••••••" required />
+        </div>
+      </div>
+
+      <!-- Remember + Forgot -->
+      <div class="flex items-center justify-between text-sm">
+        <label class="inline-flex items-center">
+          <input type="checkbox" class="form-checkbox text-indigo-600" />
+          <span class="ml-2 text-gray-700">Remember me</span>
+        </label>
+        <a href="password.html" class="text-indigo-600 hover:underline">Forgot password?</a>
+      </div>
+
+      <!-- Tombol Login -->
+      <a href="eror.html" class="submit-button w-full bg-indigo-600 text-white py-2 rounded-lg font-semibold hover:bg-indigo-700 transition duration-300 flex items-center justify-center gap-2">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path d="M5 12h14M12 5l7 7-7 7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        Login
+      </a>
+
+      <!-- Sign Up -->
+      <p class="text-sm text-center text-gray-600 mt-6">
+        Don't have an account?
+        <a href="signup.html" class="text-indigo-600 font-medium hover:underline">Sign up</a>
+      </p>
+    </form>
+  </div>
+
+</body>
+</html>
+
+
+</body>
+</html>
